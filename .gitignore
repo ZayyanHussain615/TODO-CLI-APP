@@ -1,0 +1,75 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.venv.bak
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+build/
+dist/
+*.egg
+*.egg-info/
+MANIFEST
+.pytest_cache/
+.hypothesis/
+__pypackages__/
+.local/
+.pyre/
+.pytype/
+
+# Ignore all the system files that aren't part of our project
+*.tmp
+*.bak
+*.cache
+*.log
+*.swp
+*.swo
+*~
+
+# Ignore system directories that aren't part of our project
+AppData/
+Application\ Data/
+Cookies/
+Documents/
+Local\ Settings/
+My\ Documents/
+NetHood/
+PrintHood/
+Recent/
+SendTo/
+Start\ Menu/
+Templates/
+NTUSER.*
+
+# Ignore specific non-project files
+index.html
+EE-23155*
+EE23155*
+*.m
+*.wav
+*.slxc
+*.mat
+*.mdl
+*.sldx
+*.asv
+perfume-ecommerce/
